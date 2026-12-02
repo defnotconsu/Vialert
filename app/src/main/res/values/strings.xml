@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Vialert</string>
+    <string name="default_web_client_id">TU_ID_DE_CLIENTE_WEB_DE_FIREBASE</string>
+</resources>
